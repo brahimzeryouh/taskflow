@@ -1,0 +1,18 @@
+<p>task-card works!</p>
+
+<div class="card" [class.done]="task().status === 'done'">
+    <h3>{{ task().title }}</h3>
+
+    @if (task().description) {
+    <p>{{ task().description }}</p>
+    }
+
+    <p><b>Status :</b> {{ task().status }}</p>
+    <p><b>Priorité :</b> {{ task().priority }}</p>
+
+    <button (click)="onToggle()">
+        {{ task().status === 'done' ? 'Reouvrir' : 'Terminer' }}
+    </button>
+
+    <button (click)="onRemove()">Supprimer</button>
+</div>

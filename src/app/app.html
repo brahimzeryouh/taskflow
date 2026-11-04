@@ -1,19 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<header class="site-header">
-  <a class="brand" routerLink="/" aria-label="Mon Projet, accueil">Mon Projet</a>
+<h1>TaskFlow</h1>
 
-  <nav aria-label="Navigation principale">
-    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"> Accueil </a>
-    <br>
-    <a routerLink="/about" routerLinkActive="active">À propos</a>
-    <br>
-    <a routerLink="/header" routerLinkActive="active">header</a>
-  </nav>
-</header>
-
-<main>
-  <router-outlet />
-</main>
-
-</html>
+@for (task of tasks; track task.id) {
+<app-task-card [task]="task" (toggle)="onToggle($event)" (remove)="onRemove($event)">
+</app-task-card>
+} @empty {
+<p>Aucune tache</p>
+}

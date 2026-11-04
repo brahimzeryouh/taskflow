@@ -1,0 +1,33 @@
+<form (ngSubmit)="onSubmit()" class="formulaire">
+  <div class="champ">
+    <label for="nom">Nom</label>
+    <input
+      id="nom"
+      name="nom"
+      type="text"
+      [(ngModel)]="nom"
+      placeholder="Entrez votre nom"
+      required
+    />
+  </div>
+
+  <div class="champ">
+    <label for="email">Email</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      [value]="email()"
+      (input)="onEmailInput($event)"
+      placeholder="Entrez votre email"
+      required
+    />
+  </div>
+
+  <button type="submit">Envoyer</button>
+
+  <div class="apercu">
+    <p>Nom (model) : {{ nom() }}</p>
+    <p>Email (signal) : {{ email() }}</p>
+  </div>
+</form>

@@ -1,0 +1,26 @@
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.champ input {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+button[type='submit'] {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.apercu {
+  font-size: 0.9rem;
+}
