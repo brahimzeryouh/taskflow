@@ -7,11 +7,68 @@
 }
 
 .card.done {
-    opacity: 0.6;
+    opacity: 0.65;
 }
 
 .card.done h3 {
     text-decoration: line-through;
+}
+
+.card.late {
+    border-color: #e53935;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+
+.priority-high {
+    background: #e53935;
+}
+
+.priority-medium {
+    background: #fb8c00;
+}
+
+.priority-low {
+    background: #43a047;
+}
+
+.status-todo {
+    background: #757575;
+}
+
+.status-progress {
+    background: #1e88e5;
+}
+
+.status-done {
+    background: #43a047;
+}
+
+.muted {
+    color: #888;
+    font-style: italic;
+}
+
+.late-text {
+    color: #e53935;
+    font-weight: bold;
+}
+
+.done-text {
+    color: #43a047;
+    font-weight: bold;
 }
 
 button {

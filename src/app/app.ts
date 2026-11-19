@@ -11,9 +11,9 @@ import { Task } from './models/task.model';
 })
 export class App {
   tasks: Task[] = [
-    { id: 1, title: 'Apprendre Angular', description: 'Composants w Signals', status: 'in-progress', priority: 'high' },
-    { id: 2, title: 'Creer TaskCard', status: 'todo', priority: 'medium' },
-    { id: 3, title: 'Installer projet', status: 'done', priority: 'low' },
+    { id: 1, title: 'Apprendre Angular', description: 'Composants w Signals', status: 'in-progress', priority: 'high', dueDate: '2026-12-30' },
+    { id: 2, title: 'Creer TaskCard', status: 'todo', priority: 'medium', dueDate: '2026-12-28' },
+    { id: 3, title: 'Installer projet', status: 'done', priority: 'low', dueDate: '2026-12-25' },
   ];
 
   onToggle(id: number) {
