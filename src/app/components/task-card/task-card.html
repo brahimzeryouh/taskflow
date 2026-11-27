@@ -28,11 +28,11 @@
     }
 
     @if (isLate) {
-    <p class="late-text">⚠️ En retard</p>
+    <p class="late-text">En retard</p>
     }
 
     @if (task().status === 'done') {
-    <p class="done-text">✅ Tache terminee</p>
+    <p class="done-text">Tache terminee</p>
     }
 
     <button (click)="onToggle()">
