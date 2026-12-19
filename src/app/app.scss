@@ -1,41 +1,24 @@
-h1 {
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: #1e88e5;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
     font-family: Arial, sans-serif;
 }
 
-.stats {
-    display: flex;
-    gap: 12px;
-    margin: 16px 0;
+nav a.active {
+    text-decoration: underline;
 }
 
-.stat {
-    flex: 1;
-    border: 1px solid #ddd;
-    border-radius: 12px;
-    padding: 16px;
-    text-align: center;
-    background: #f8f9fa;
-}
-
-.stat strong {
-    display: block;
-    font-size: 28px;
-}
-
-.stat span {
-    color: #666;
-    font-size: 14px;
-}
-
-.progress-bar {
-    height: 12px;
-    background: #e0e0e0;
-    border-radius: 999px;
-    overflow: hidden;
-}
-
-.progress-fill {
-    height: 100%;
-    background: #43a047;
-    transition: width 0.3s;
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: Arial, sans-serif;
 }

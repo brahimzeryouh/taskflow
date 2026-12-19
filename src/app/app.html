@@ -1,35 +1,8 @@
-<h1>TaskFlow</h1>
+<nav>
+    <a routerLink="/tasks" routerLinkActive="active">TaskFlow</a>
+    <a routerLink="/tasks/new" routerLinkActive="active">+ Nouvelle tache</a>
+</nav>
 
-<div class="stats">
-    <div class="stat">
-        <strong>{{ total() }}</strong>
-        <span>Total</span>
-    </div>
-
-    <div class="stat">
-        <strong>{{ todoCount() }}</strong>
-        <span>A faire</span>
-    </div>
-
-    <div class="stat">
-        <strong>{{ inProgressCount() }}</strong>
-        <span>En cours</span>
-    </div>
-
-    <div class="stat">
-        <strong>{{ doneCount() }}</strong>
-        <span>Terminees</span>
-    </div>
-</div>
-
-<div class="progress-bar">
-    <div class="progress-fill" [style.width.%]="progress()"></div>
-</div>
-<p>{{ progress() }}% termine</p>
-
-@for (task of tasks(); track task.id) {
-<app-task-card [task]="task" (toggle)="onToggle($event)" (remove)="onRemove($event)">
-</app-task-card>
-} @empty {
-<p>Aucune tache</p>
-}
+<main>
+    <router-outlet></router-outlet>
+</main>
